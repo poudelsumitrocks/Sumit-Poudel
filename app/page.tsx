@@ -54,9 +54,9 @@ export default function Home() {
         <div className="pt-8 border-t border-neutral-900 flex justify-between items-center text-neutral-500 text-sm">
           <p>Notify me when it's ready</p>
           <div className="flex gap-4">
-            <a href="https://github.com/sandeepThapaMagar520" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors cursor-pointer"><Github className="w-5 h-5" /></a>
-            <a href="https://www.linkedin.com/in/sandeep-thapa-magar-a907a3282/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors cursor-pointer"><Linkedin className="w-5 h-5" /></a>
-            <a href="mailto:sandeepthapa520@gmail.com" className="hover:text-white transition-colors cursor-pointer"><Mail className="w-5 h-5" /></a>
+            <a href="https://github.com/poudelsumitrocks" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors cursor-pointer"><Github className="w-5 h-5" /></a>
+            <a href="https://www.linkedin.com/in/sumit-poudel-b7386731a/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors cursor-pointer"><Linkedin className="w-5 h-5" /></a>
+            <a href="hello@sumitpoudel21.com.np" className="hover:text-white transition-colors cursor-pointer"><Mail className="w-5 h-5" /></a>
           </div>
         </div>
 
